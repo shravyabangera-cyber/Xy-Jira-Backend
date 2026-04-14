@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node -e ':*)",
+      "Bash(pkill -f \"node server.js\")",
+      "Bash(node server.js)",
+      "Bash(curl -s \"http://localhost:3001/api/sprint-collab-qa?sprints=POS%20Sprint%208&projects=XYPOS\")",
+      "Bash(curl -s \"http://localhost:3001/api/active-sprints/XYPOS\")"
+    ]
+  }
+}
